@@ -1,6 +1,8 @@
 # 👋 Hi, I'm Arham Irshad
 
 <h3 align="center">AI Developer | Python Developer | Exploring Intelligent Agents</h3>
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/80728820-e06b-4f96-9c9e-9df46f0cc0a5" width="600">
+<br><br>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+AI-Powered+Applications;Exploring+LangGraph+%26+AI+Agents;Turning+Ideas+Into+Technology;Always+Learning+Something+New" alt="Typing SVG" />
